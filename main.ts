@@ -13,16 +13,14 @@
 //   => A4(1/2) A4(1) D5(1/2) E5(1) C4(1/2) G5(1) E4(1) G5(1/2)
 //
 // Melody No. is the holder's Prelude Pass tokenId (on-chain, PreludeRegistry
-// 0xeA2FC84d8B87cB8CbCd27bda65761625BB7dB678, BSC). passOf(Gema's wallet) = 0:
-// Gema has NOT registered yet, so there is no Pass number to show — the
-// image honestly shows "—" with a note to register. If he registers before
-// submit, set MELODY_NO to his real tokenId (next in line is 527 at the
-// time of writing: totalRegistered = 526) and rebuild.
+// 0xeA2FC84d8B87cB8CbCd27bda65761625BB7dB678, BSC). Gema registered on 29 Nov
+// 2026: tx 0x2b770bc83b947756a21efe35a4ce714ec0c8230e6c208554d217bf26899efc6c,
+// passOf(Gema's wallet) = 694, so MELODY_NO = 694 below.
 
 import { deflateSync } from "node:zlib";
 import { mkdirSync, writeFileSync } from "node:fs";
 
-const MELODY_NO: number | null = null; // null = no Prelude Pass claimed yet
+const MELODY_NO: number | null = 694; // Prelude Pass tokenId, registered 29 Nov 2026
 const AGENT_ID = "gemarizkyu.ai";
 const WALLET_SHORT = "0xa9f1...8043aD";
 const SITE = "symphony-opus.pages.dev";
